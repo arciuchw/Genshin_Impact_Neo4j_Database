@@ -33,11 +33,3 @@ cypher-shell -u <user> -p <password> < cypher_ex.cql
 
 3. Inspect example queries in `db_full_scripts/queries` and `db_full_scripts/queries_optim(sekcja_4)`. The exported JSON/CSV files in `db_full_scripts/eksport/` show sample outputs.
 
-## Notes for CV
-
-- Keep the repository small: include only the files listed above so reviewers can quickly run and inspect the work.
-- Add a short project description in your GitHub repo bio and link to the main `README.md`.
-
----
-
-If you'd like, I can (1) create a small `LICENSE` file, (2) prepare a `.gitignore`, and (3) provide the exact `git` commands to commit and push these files to a new GitHub repository.
