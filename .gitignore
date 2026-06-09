@@ -1,0 +1,27 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# Neo4j local DB files (don't include database dumps)
+/neo4j/data/
+/data/
+/*.db
+
+# Large export or binary files
+*.tgz
+*.tar
+*.zip
+*.jar
+
+# OneDrive and other sync metadata
+~$*

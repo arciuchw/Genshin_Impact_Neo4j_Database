@@ -1,0 +1,1 @@
+CREATE TEXT INDEX weaponDescIndex FOR (w:Weapon) ON (w.passive_desc);
